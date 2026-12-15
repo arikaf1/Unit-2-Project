@@ -11,3 +11,9 @@ A full-stack job board and application tracking web application built with React
 - **Job Management (CRUD):** Add custom job listings, edit existing postings, and delete listings persisted in MySQL.
 - **Unified Filtering:** Filter jobs by high pay, remote/hybrid work models, or full-time/flexible schedules.
 - **Application Status Tracker:** Apply with One-Click Apply or log applications manually, update interview stages (`Applied`, `Interviewing`, `Offered`, `Closed`), log interview dates, and remove entries.
+
+## Setup & Installation
+### 1. MySQL Database Setup
+1. Open MySQL Workbench and create a schema named `application_guru`:
+   ```sql
+   CREATE DATABASE application_guru;
