@@ -1,5 +1,6 @@
 import React from 'react';
 
+// Reusable labeled text input component used in forms
 function FormInput({ label, value, onChange, placeholder, type = 'text' }) {
   return (
     <>
