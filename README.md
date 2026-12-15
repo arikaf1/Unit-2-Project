@@ -29,3 +29,14 @@ A full-stack job board and application tracking web application built with React
    ```bash
    npm install
    npm run dev
+
+## API Endpoints
+### Job Listings (`/api/jobs`)
+
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `GET` | `/api/jobs` | Retrieve all job listings |
+| `GET` | `/api/jobs/{id}` | Retrieve a single job listing by ID |
+| `POST` | `/api/jobs` | Create a new job listing |
+| `PUT` | `/api/jobs/{id}` | Update an existing job listing |
+| `DELETE` | `/api/jobs/{id}` | Delete a job listing |
