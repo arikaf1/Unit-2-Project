@@ -1,1 +1,13 @@
-# Unit-2-Project
+# Application Guru
+A full-stack job board and application tracking web application built with React, Spring Boot, and MySQL. Application Guru emphasizes upfront transparency on pay, hours, interview rounds, and company reviews while letting job seekers track their application stages.
+
+## Tech Stack
+- **Frontend:** React (Vite), React Router, JavaScript, CSS3
+- **Backend:** Java, Spring Boot, Spring Web, Spring Data JPA (Hibernate)
+- **Database:** MySQL 8
+
+## Key Features
+- **Transparent Job Board:** View upfront salary, schedule/work model, interview rounds, and employee reviews.
+- **Job Management (CRUD):** Add custom job listings, edit existing postings, and delete listings persisted in MySQL.
+- **Unified Filtering:** Filter jobs by high pay, remote/hybrid work models, or full-time/flexible schedules.
+- **Application Status Tracker:** Apply with One-Click Apply or log applications manually, update interview stages (`Applied`, `Interviewing`, `Offered`, `Closed`), log interview dates, and remove entries.
