@@ -1,5 +1,6 @@
 import React from 'react';
 
+// Reusable styled button component used across forms and cards
 function CustomButton({ onClick, children, type = "button", style = {} }) {
   return (
     <button 
