@@ -13,7 +13,7 @@ public class ApplicationGuruBackendApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(ApplicationGuruBackendApplication.class, args);
 	}
-
+	// Seeds starter job listings into MySQL if the table is empty
 	@Bean
 	CommandLineRunner seedDatabase(JobListingRepository jobListingRepository) {
 		return args -> {
