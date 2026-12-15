@@ -40,3 +40,12 @@ A full-stack job board and application tracking web application built with React
 | `POST` | `/api/jobs` | Create a new job listing |
 | `PUT` | `/api/jobs/{id}` | Update an existing job listing |
 | `DELETE` | `/api/jobs/{id}` | Delete a job listing |
+
+### Applications (`/api/applications`)
+
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `GET` | `/api/applications` | Retrieve all tracked applications |
+| `POST` | `/api/applications` | Log a new job application |
+| `PUT` | `/api/applications/{id}` | Update application stage or interview details |
+| `DELETE` | `/api/applications/{id}` | Delete a tracked application |
