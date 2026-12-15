@@ -6,6 +6,7 @@ import About from './components/About';
 import NewJobForm from './components/NewJobForm';
 import StatusTracker from './components/StatusTracker';
 
+// Main application component defining routes and transparent job board
 function Home() {
   const [jobs, setJobs] = useState([]);
   const [loading, setLoading] = useState(true);
