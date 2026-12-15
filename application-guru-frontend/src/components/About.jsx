@@ -1,5 +1,6 @@
 import React from 'react';
 
+// Displays the mission and purpose of Application Guru
 function About() {
   return (
     <div style={{ padding: '24px', maxWidth: '700px', margin: '0 auto', fontFamily: 'sans-serif', lineHeight: '1.6' }}>

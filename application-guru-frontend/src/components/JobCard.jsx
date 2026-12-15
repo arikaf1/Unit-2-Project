@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 
+// Displays a job listing card with One-Click Apply, Edit, and Delete actions
 function JobCard({ job, onUpdateJob, onDeleteJob }) {
   const [applied, setApplied] = useState(false);
   const [isEditing, setIsEditing] = useState(false);

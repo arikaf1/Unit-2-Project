@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import CustomButton from './CustomButton';
 import FormInput from './FormInput';
 
+// Tracks job applications with manual logging, stage updates, interview dates, and deletion
 function StatusTracker() {
   const [trackedJobs, setTrackedJobs] = useState([]);
   const [newTitle, setNewTitle] = useState('');

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import CustomButton from './CustomButton';
 
+// Form component for creating and submitting new custom job listings
 function NewJobForm({ onAddJob }) {
   const [title, setTitle] = useState("");
   const [company, setCompany] = useState("");

@@ -1,6 +1,7 @@
 package com.applicationguru.application_guru_backend.models;
 
 import jakarta.persistence.*;
+// Represents a tracked job application linked to a JobListing
 
 @Entity
 @Table(name = "applications")
