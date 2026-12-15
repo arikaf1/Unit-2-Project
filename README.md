@@ -49,3 +49,8 @@ A full-stack job board and application tracking web application built with React
 | `POST` | `/api/applications` | Log a new job application |
 | `PUT` | `/api/applications/{id}` | Update application stage or interview details |
 | `DELETE` | `/api/applications/{id}` | Delete a tracked application |
+
+## Future Enhancements
+- User authentication and personalized applicant profiles
+- Keyword and location-based search filtering
+- Automated email reminders for upcoming interview dates
