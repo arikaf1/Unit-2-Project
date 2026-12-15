@@ -7,6 +7,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+// REST controller exposing /api/jobs CRUD endpoints
 
 @RestController
 @RequestMapping("/api/jobs")
