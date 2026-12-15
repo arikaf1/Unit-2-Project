@@ -22,3 +22,10 @@ A full-stack job board and application tracking web application built with React
 1. Open the `application-guru-backend` folder in IntelliJ IDEA.
 2. Set the `MYSQL_PASSWORD` environment variable in your Run Configuration to match your local MySQL password.
 3. Run `ApplicationGuruBackendApplication` (starts on `http://localhost:8080` and auto-seeds starter job listings).
+
+### 3. Frontend Setup (`application-guru-frontend`)
+1. Open the `application-guru-frontend` folder in VS Code.
+2. Install dependencies and start the development server:
+   ```bash
+   npm install
+   npm run dev
