@@ -17,3 +17,8 @@ A full-stack job board and application tracking web application built with React
 1. Open MySQL Workbench and create a schema named `application_guru`:
    ```sql
    CREATE DATABASE application_guru;
+
+### 2. Backend Setup (`application-guru-backend`)
+1. Open the `application-guru-backend` folder in IntelliJ IDEA.
+2. Set the `MYSQL_PASSWORD` environment variable in your Run Configuration to match your local MySQL password.
+3. Run `ApplicationGuruBackendApplication` (starts on `http://localhost:8080` and auto-seeds starter job listings).
