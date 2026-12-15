@@ -1,6 +1,7 @@
 package com.applicationguru.application_guru_backend.models;
 
 import jakarta.persistence.*;
+// Represents a transparent job listing stored in the MySQL database
 
 @Entity
 @Table(name = "job_listings")
