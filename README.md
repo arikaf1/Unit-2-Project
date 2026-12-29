@@ -1,56 +1,38 @@
-# Application Guru
-A full-stack job board and application tracking web application built with React, Spring Boot, and MySQL. Application Guru emphasizes upfront transparency on pay, hours, interview rounds, and company reviews while letting job seekers track their application stages.
+## Project Overview
+Application Guru is a full-stack job board and application tracking web app built with React, Spring Boot, and MySQL. Many job boards hide salary ranges, weekly hours, and interview steps until late in the hiring process. Application Guru puts pay, schedule expectations, interview rounds, and employee reviews right on each job card. Users can also add, edit, delete, and filter listings, apply in one click, and track each application's stage in one place.
 
-## Tech Stack
-- **Frontend:** React (Vite), React Router, JavaScript, CSS3
-- **Backend:** Java, Spring Boot, Spring Web, Spring Data JPA (Hibernate)
-- **Database:** MySQL 8
+## Wireframes
+![Application Guru Wireframe](docs/wireframe.png)
+- Wireframe Link: [View Wireframe](PASTE_YOUR_WIREFRAME_LINK_HERE)
 
-## Key Features
-- **Transparent Job Board:** View upfront salary, schedule/work model, interview rounds, and employee reviews.
-- **Job Management (CRUD):** Add custom job listings, edit existing postings, and delete listings persisted in MySQL.
-- **Unified Filtering:** Filter jobs by high pay, remote/hybrid work models, or full-time/flexible schedules.
-- **Application Status Tracker:** Apply with One-Click Apply or log applications manually, update interview stages (`Applied`, `Interviewing`, `Offered`, `Closed`), log interview dates, and remove entries.
+## Entity Relationship Diagram (ERD)
+![Application Guru ERD](docs/erd.png)
 
-## Setup & Installation
-### 1. MySQL Database Setup
-1. Open MySQL Workbench and create a schema named `application_guru`:
-   ```sql
-   CREATE DATABASE application_guru;
+```mermaid
+erDiagram
+    job_listings ||--o{ applications : "has many"
+    job_listings {
+        BIGINT id PK
+        VARCHAR title
+        VARCHAR company
+        VARCHAR pay
+        VARCHAR hours
+        VARCHAR interview
+        VARCHAR review
+    }
+    applications {
+        BIGINT id PK
+        VARCHAR title
+        VARCHAR company
+        VARCHAR status
+        VARCHAR date_applied
+        VARCHAR interview_date
+        VARCHAR notes
+        BIGINT job_listing_id FK "nullable"
+    }
+```
 
-### 2. Backend Setup (`application-guru-backend`)
-1. Open the `application-guru-backend` folder in IntelliJ IDEA.
-2. Set the `MYSQL_PASSWORD` environment variable in your Run Configuration to match your local MySQL password.
-3. Run `ApplicationGuruBackendApplication` (starts on `http://localhost:8080` and auto-seeds starter job listings).
+## Unsolved Problems & Future Features
+- **Live backend hosting:** The React frontend is deployed on Vercel, while the Spring Boot API and MySQL database currently run locally on `http://localhost:8080`.
+- **Future features:** User accounts and login, keyword and location search filtering, and email reminders for upcoming interviews.
 
-### 3. Frontend Setup (`application-guru-frontend`)
-1. Open the `application-guru-frontend` folder in VS Code.
-2. Install dependencies and start the development server:
-   ```bash
-   npm install
-   npm run dev
-
-## API Endpoints
-### Job Listings (`/api/jobs`)
-
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/api/jobs` | Retrieve all job listings |
-| `GET` | `/api/jobs/{id}` | Retrieve a single job listing by ID |
-| `POST` | `/api/jobs` | Create a new job listing |
-| `PUT` | `/api/jobs/{id}` | Update an existing job listing |
-| `DELETE` | `/api/jobs/{id}` | Delete a job listing |
-
-### Applications (`/api/applications`)
-
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/api/applications` | Retrieve all tracked applications |
-| `POST` | `/api/applications` | Log a new job application |
-| `PUT` | `/api/applications/{id}` | Update application stage or interview details |
-| `DELETE` | `/api/applications/{id}` | Delete a tracked application |
-
-## Future Enhancements
-- User authentication and personalized applicant profiles
-- Keyword and location-based search filtering
-- Automated email reminders for upcoming interview dates
