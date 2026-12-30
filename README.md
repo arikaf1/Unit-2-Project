@@ -43,19 +43,19 @@
 <details>
 <summary><b>Home</b></summary>
 <br>
-<img src="docs/home.png" alt="Application Guru Home page showing the Team Workplace banner, unified filter dropdown, and Add Custom Job form" width="100%">
+<img src="docs/home.png.png" alt="Application Guru Home page showing the Team Workplace banner, unified filter dropdown, and Add Custom Job form" width="100%">
 </details>
 
 <details>
 <summary><b>About Mission</b></summary>
 <br>
-<img src="docs/about-mission.png" alt="Application Guru About Mission page explaining upfront job transparency and contact email" width="100%">
+<img src="docs/about-mission.png.png" alt="Application Guru About Mission page explaining upfront job transparency and contact email" width="100%">
 </details>
 
 <details>
 <summary><b>Status Tracker</b></summary>
 <br>
-<img src="docs/status-tracker.png" alt="Application Guru Status Tracker page showing the Log an Application Entry form and stage selector" width="100%">
+<img src="docs/status-tracker.png.png" alt="Application Guru Status Tracker page showing the Log an Application Entry form and stage selector" width="100%">
 </details>
 
 ---
